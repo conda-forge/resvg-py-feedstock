@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.5.0"
+  version: "0.6.0"
 
 package:
   name: resvg-py
@@ -9,10 +9,10 @@ package:
 
 source:
   url: https://pypi.org/packages/source/r/resvg-py/resvg_py-${{ version }}.tar.gz
-  sha256: 6d3bf8e866b4e129524d9432a809138b2d100931d8d635bc81294002abcdfd46
+  sha256: 35fbfe8c187117d537794851b6bcfb27dc8c2e831afde21ec1016e4b5793623c
 
 build:
-  number: 4
+  number: 0
   # The extension targets the stable ABI, so one build covers every GIL-enabled
   # CPython. If a free-threading migration ever reaches this feedstock, is_abi3
   # is false there and it falls back to a per-version abi3t build.
